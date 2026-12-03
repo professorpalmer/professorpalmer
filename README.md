@@ -2,9 +2,9 @@
 
 I measure agent systems, and I repair them at the cheapest layer that moves the result: the prompt, the harness, the serving stack or the weights.
 
-- I design the system, the experiment and the gate. Agent workers write most of the code.
+- I design the system, the experiment and the gate.
 - A change ships only after a paired run against the version before it.
-- No release ships until the audit gate passes.
+- I build with agent workers. No release ships until the audit gate passes.
 
 Senior Machine Learning Engineer, Pacers Sports & Entertainment · Carmel, Indiana
 
